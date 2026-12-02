@@ -1,5 +1,6 @@
 
 import "./App.css";
+import Countries from "./components/Countries/Countries";
 
 function App() {
 
@@ -7,7 +8,8 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>Get started</h1>
+          <h1 className="text-3xl">React countries</h1>
+          <Countries></Countries>
         </div>
       </section>
     </>
