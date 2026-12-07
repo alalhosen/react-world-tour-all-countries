@@ -5,7 +5,7 @@ const Countries = () => {
   const [countries, setCountries] = useState([]);
 
   useEffect(() => {
-    fetch("/public/news.json")
+    fetch("/public/countries.json")
       .then((res) => res.json())
       .then((data) => setCountries(data));
   }, []);

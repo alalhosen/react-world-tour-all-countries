@@ -1,0 +1,188 @@
+[
+  {
+    "name": { "common": "Afghanistan" },
+    "capital": "Kabul",
+    "flag": "https://flagcdn.com/w320/af.png",
+    "car": { "cca2": "AF", "cca3": "AFG", "ccn3": "304" }
+  },
+  {
+    "name": { "common": "Albania" },
+    "capital": "Tirana",
+    "flag": "https://flagcdn.com/w320/al.png",
+    "car": { "cca2": "AL", "cca3": "ALB", "ccn3": "008" }
+  },
+  {
+    "name": { "common": "Algeria" },
+    "capital": "Algiers",
+    "flag": "https://flagcdn.com/w320/dz.png",
+    "car": { "cca2": "DZ", "cca3": "DZA", "ccn3": "012" }
+  },
+  {
+    "name": { "common": "Andorra" },
+    "capital": "Andorra la Vella",
+    "flag": "https://flagcdn.com/w320/ad.png",
+    "car": { "cca2": "AD", "cca3": "AND", "ccn3": "020" }
+  },
+  {
+    "name": { "common": "Angola" },
+    "capital": "Luanda",
+    "flag": "https://flagcdn.com/w320/ao.png",
+    "car": { "cca2": "AO", "cca3": "AGO", "ccn3": "024" }
+  },
+  {
+    "name": { "common": "Antigua and Barbuda" },
+    "capital": "Saint John's",
+    "flag": "https://flagcdn.com/w320/ag.png",
+    "car": { "cca2": "AG", "cca3": "ATG", "ccn3": "028" }
+  },
+  {
+    "name": { "common": "Argentina" },
+    "capital": "Buenos Aires",
+    "flag": "https://flagcdn.com/w320/ar.png",
+    "car": { "cca2": "AR", "cca3": "ARG", "ccn3": "032" }
+  },
+  {
+    "name": { "common": "Armenia" },
+    "capital": "Yerevan",
+    "flag": "https://flagcdn.com/w320/am.png",
+    "car": { "cca2": "AM", "cca3": "ARM", "ccn3": "051" }
+  },
+  {
+    "name": { "common": "Australia" },
+    "capital": "Canberra",
+    "flag": "https://flagcdn.com/w320/au.png",
+    "car": { "cca2": "AU", "cca3": "AUS", "ccn3": "036" }
+  },
+  {
+    "name": { "common": "Austria" },
+    "capital": "Vienna",
+    "flag": "https://flagcdn.com/w320/at.png",
+    "car": { "cca2": "AT", "cca3": "AUT", "ccn3": "040" }
+  },
+  {
+    "name": { "common": "Azerbaijan" },
+    "capital": "Baku",
+    "flag": "https://flagcdn.com/w320/az.png",
+    "car": { "cca2": "AZ", "cca3": "AZE", "ccn3": "031" }
+  },
+  {
+    "name": { "common": "Bahamas" },
+    "capital": "Nassau",
+    "flag": "https://flagcdn.com/w320/bs.png",
+    "car": { "cca2": "BS", "cca3": "BHS", "ccn3": "044" }
+  },
+  {
+    "name": { "common": "Bahrain" },
+    "capital": "Manama",
+    "flag": "https://flagcdn.com/w320/bh.png",
+    "car": { "cca2": "BH", "cca3": "BHR", "ccn3": "048" }
+  },
+  {
+    "name": { "common": "Bangladesh" },
+    "capital": "Dhaka",
+    "flag": "https://flagcdn.com/w320/bd.png",
+    "car": { "cca2": "BD", "cca3": "BGD", "ccn3": "050" }
+  },
+  {
+    "name": { "common": "Barbados" },
+    "capital": "Bridgetown",
+    "flag": "https://flagcdn.com/w320/bb.png",
+    "car": { "cca2": "BB", "cca3": "BRB", "ccn3": "052" }
+  },
+  {
+    "name": { "common": "Belarus" },
+    "capital": "Minsk",
+    "flag": "https://flagcdn.com/w320/by.png",
+    "car": { "cca2": "BY", "cca3": "BLR", "ccn3": "112" }
+  },
+  {
+    "name": { "common": "Belgium" },
+    "capital": "Brussels",
+    "flag": "https://flagcdn.com/w320/be.png",
+    "car": { "cca2": "BE", "cca3": "BEL", "ccn3": "056" }
+  },
+  {
+    "name": { "common": "Belize" },
+    "capital": "Belmopan",
+    "flag": "https://flagcdn.com/w320/bz.png",
+    "car": { "cca2": "BZ", "cca3": "BLZ", "ccn3": "084" }
+  },
+  {
+    "name": { "common": "Benin" },
+    "capital": "Porto-Novo",
+    "flag": "https://flagcdn.com/w320/bj.png",
+    "car": { "cca2": "BJ", "cca3": "BEN", "ccn3": "204" }
+  },
+  {
+    "name": { "common": "Bhutan" },
+    "capital": "Thimphu",
+    "flag": "https://flagcdn.com/w320/bt.png",
+    "car": { "cca2": "BT", "cca3": "BTN", "ccn3": "064" }
+  },
+  {
+    "name": { "common": "Bolivia" },
+    "capital": "Sucre",
+    "flag": "https://flagcdn.com/w320/bo.png",
+    "car": { "cca2": "BO", "cca3": "BOL", "ccn3": "068" }
+  },
+  {
+    "name": { "common": "Bosnia and Herzegovina" },
+    "capital": "Sarajevo",
+    "flag": "https://flagcdn.com/w320/ba.png",
+    "car": { "cca2": "BA", "cca3": "BIH", "ccn3": "070" }
+  },
+  {
+    "name": { "common": "Botswana" },
+    "capital": "Gaborone",
+    "flag": "https://flagcdn.com/w320/bw.png",
+    "car": { "cca2": "BW", "cca3": "BWA", "ccn3": "072" }
+  },
+  {
+    "name": { "common": "Brazil" },
+    "capital": "Brasília",
+    "flag": "https://flagcdn.com/w320/br.png",
+    "car": { "cca2": "BR", "cca3": "BRA", "ccn3": "076" }
+  },
+  {
+    "name": { "common": "Brunei" },
+    "capital": "Bandar Seri Begawan",
+    "flag": "https://flagcdn.com/w320/bn.png",
+    "car": { "cca2": "BN", "cca3": "BRN", "ccn3": "096" }
+  },
+  {
+    "name": { "common": "Bulgaria" },
+    "capital": "Sofia",
+    "flag": "https://flagcdn.com/w320/bg.png",
+    "car": { "cca2": "BG", "cca3": "BGR", "ccn3": "100" }
+  },
+  {
+    "name": { "common": "Burkina Faso" },
+    "capital": "Ouagadougou",
+    "flag": "https://flagcdn.com/w320/bf.png",
+    "car": { "cca2": "BF", "cca3": "BFA", "ccn3": "854" }
+  },
+  {
+    "name": { "common": "Burundi" },
+    "capital": "Bujumbura",
+    "flag": "https://flagcdn.com/w320/bi.png",
+    "car": { "cca2": "BI", "cca3": "BDI", "ccn3": "108" }
+  },
+  {
+    "name": { "common": "Cabo Verde" },
+    "capital": "Praia",
+    "flag": "https://flagcdn.com/w320/cv.png",
+    "car": { "cca2": "CV", "cca3": "CPV", "ccn3": "132" }
+  },
+  {
+    "name": { "common": "Cambodia" },
+    "capital": "Phnom Penh",
+    "flag": "https://flagcdn.com/w320/kh.png",
+    "car": { "cca2": "KH", "cca3": "KHM", "ccn3": "116" }
+  },
+  {
+    "name": { "common": "Cameroon" },
+    "capital": "Yaoundé",
+    "flag": "https://flagcdn.com/w320/cm.png",
+    "car": { "cca2": "CM", "cca3": "CMR", "ccn3": "120" }
+  }
+]
