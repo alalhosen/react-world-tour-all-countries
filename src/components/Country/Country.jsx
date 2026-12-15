@@ -1,7 +1,7 @@
 const Country = ({ country }) => {
   const { name, flag, capital, relation, population } = country;
   return (
-    <div className="border border-t-orange-300 mr-10">
+    <div className="border border-orange-500 rounded-lg m-12 p-10 my-4">
       <h3>Name: {name?.common}</h3>
       <img  src={flag} alt="" />
       <h2>Capital: {capital}</h2>
