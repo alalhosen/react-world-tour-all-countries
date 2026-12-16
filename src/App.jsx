@@ -8,7 +8,7 @@ function App() {
     <>
       <section id="center">
         <div className="ml-4">
-          <h1 className="text-3xl">React countries</h1>
+          <p className="text-3xl">React countries</p>
           <Countries></Countries>
         </div>
       </section>
