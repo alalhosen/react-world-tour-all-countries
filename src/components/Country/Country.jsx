@@ -15,8 +15,7 @@ const Country = ({ country }) => {
       <p>Capital: {capital}</p>
       <p>Relation: {relation}</p>
       <p>Population: {population}</p>
-      {/* <button className="btn btn-soft btn-primary" onClick={handleVisited}>Visited</button> */}
-      <button className="btn btn-soft btn-primary">Primary</button>
+      <button className="btn btn-soft btn-primary" onClick={handleVisited}>Visited</button>
       {visited && 'I have visited'}
     </div>
   );
