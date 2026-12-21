@@ -5,18 +5,20 @@ const Country = ({ country }) => {
 
   const [visited, setVisited] = useState(false);
   const handleVisited = () => {
-    setVisited(true);
+    setVisited(!visited);
   };
 
   return (
-    <div className="border border-orange-500 rounded-lg m-12 p-10 my-4">
+    <div className="border border-orange-500 rounded-lg m-12 p-5 my-4">
       <h3>Name: {name?.common}</h3>
       <img src={flag} alt="" />
       <p>Capital: {capital}</p>
       <p>Relation: {relation}</p>
       <p>Population: {population}</p>
-      <button className="btn btn-soft btn-primary" onClick={handleVisited}>Visited</button>
-      {visited && 'I have visited'}
+      <button className="btn btn-soft btn-primary" onClick={handleVisited}>
+        {visited ? "Visited" : "Going"}
+      </button>
+      {visited ? "I have visited" : "I want to visit"}
     </div>
   );
 };
