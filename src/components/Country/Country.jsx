@@ -10,8 +10,8 @@ const Country = ({ country }) => {
 
   return (
     <div className="border border-orange-500 rounded-lg m-12 p-5 my-4">
-      <div className={${visited && 'bg-blue-400'}>
-        <h3>Name: {name?.common}</h3>
+      <div className={`country ${visited ? "bg-blue-200" : "non-visited"}`}>
+        <h3 style={{ color: visited ? "purple" : "black" }}>{name?.common}</h3>
         <img src={flag} alt="" />
         <p>Capital: {capital}</p>
         <p>Relation: {relation}</p>
