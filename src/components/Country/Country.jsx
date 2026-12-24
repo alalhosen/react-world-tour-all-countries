@@ -8,7 +8,6 @@ const Country = ({ country, handleVisitedCountry }) => {
     setVisited(!visited);
   };
 
-
   // console.log(handleVisitedCountry)
 
   return (
@@ -19,7 +18,7 @@ const Country = ({ country, handleVisitedCountry }) => {
         <p>Capital: {capital}</p>
         <p>Relation: {relation}</p>
         <p>Population: {population}</p>
-        <button className="bg-gray-300 p-2 rounded" onClick={}>
+        <button className="bg-gray-300 p-2 rounded" onClick={()=>handleVisitedCountry(country)}>
           Mark VIsited
         </button>
         <br />
