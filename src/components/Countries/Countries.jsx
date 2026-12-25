@@ -18,9 +18,15 @@ const Countries = () => {
     setVisitedCountries(newVisitedCountries);
   };
 
+  const handleVisitedFlags=flag=>{
+    const newVisitedFlags=[...visitedFlags,flag]
+    setVisitedFlags(newVisitedFlags)
+  }
+
   return (
     <div>
       <h3>Countries: {countries.length}</h3>
+      {/* visited country */}
       <div>
         <h5>Visited countries: {visitedCountries.length}</h5>
         <ul>
@@ -29,10 +35,17 @@ const Countries = () => {
           ))}
         </ul>
       </div>
+      <div>
+        {
+          visitedFlags.map(flag=> <img src={flag}></img>)
+        }
+      </div>
+      {/* display countries */}
       <div className="grid grid-cols-3">
         {countries.map((country) => (
           <Country
             handleVisitedCountry={handleVisitedCountry}
+            handleVisitedFlags={handleVisitedFlags}
             country={country}
           ></Country>
         ))}

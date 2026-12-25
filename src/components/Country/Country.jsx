@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const Country = ({ country, handleVisitedCountry }) => {
+const Country = ({ country, handleVisitedCountry, handleVisitedFlags }) => {
   const { name, flag, capital, relation, population } = country;
 
   const [visited, setVisited] = useState(false);
@@ -21,6 +21,8 @@ const Country = ({ country, handleVisitedCountry }) => {
         <button className="bg-gray-300 p-2 rounded" onClick={()=>handleVisitedCountry(country)}>
           Mark VIsited
         </button>
+        <br />
+        <button className="bg-red-200 p-2 rounded" onClick={()=>handleVisitedFlags(country.flag.png)}>Add Flag</button>
         <br />
         <button
           className="btn btn-primary bg-blue-400 h-6 p-2"
