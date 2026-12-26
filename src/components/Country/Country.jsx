@@ -11,26 +11,38 @@ const Country = ({ country, handleVisitedCountry, handleVisitedFlags }) => {
   // console.log(handleVisitedCountry)
 
   return (
-    <div className="border border-orange-500 rounded-lg m-12 p-5 my-4">
+    <div className="border border-orange-500 rounded-lg m-4 p-4">
       <div className={`country ${visited ? "bg-blue-200" : "non-visited"}`}>
-        <h3 style={{ color: visited ? "purple" : "black" }}>{name?.common}</h3>
-        <img src={flag} alt="" />
-        <p>Capital: {capital}</p>
-        <p>Relation: {relation}</p>
-        <p>Population: {population}</p>
-        <button className="bg-gray-300 p-2 rounded" onClick={()=>handleVisitedCountry(country)}>
-          Mark VIsited
-        </button>
-        <br />
-        <button className="bg-red-200 p-2 rounded" onClick={()=>handleVisitedFlags(country.flag.png)}>Add Flag</button>
-        <br />
-        <button
-          className="btn btn-primary bg-blue-400 h-6 p-2"
-          onClick={handleVisited}
-        >
-          {visited ? "Visited" : "Going"}
-        </button>
-        {visited ? " I have visited" : " I want to visit"}
+        <div className="space-y-2">
+          <h3 style={{ color: visited ? "purple" : "black" }}>
+            {name?.common}
+          </h3>
+          <img src={flag} alt="" />
+          <p>Capital: {capital}</p>
+          <p>Relation: {relation}</p>
+          <p>Population: {population}</p>
+          <button
+            className="bg-gray-300 p-2 rounded"
+            onClick={() => handleVisitedCountry(country)}
+          >
+            Mark VIsited
+          </button>
+          <br />
+          <button
+            className="bg-red-200 p-2 rounded"
+            onClick={() => handleVisitedFlags(country.flag.png)}
+          >
+            Add Flag
+          </button>
+          <br />
+          <button
+            className="btn btn-primary bg-blue-400 h-6 p-2"
+            onClick={handleVisited}
+          >
+            {visited ? "Visited" : "Going"}
+          </button>
+          {visited ? " I have visited" : " I want to visit"}
+        </div>
       </div>
     </div>
   );
