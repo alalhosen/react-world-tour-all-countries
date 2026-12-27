@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Country from "../Country/Country";
+import Footer from "../Footer/Footer";
 
 const Countries = () => {
   const [countries, setCountries] = useState([]);
@@ -50,6 +51,7 @@ const Countries = () => {
           ></Country>
         ))}
       </div>
+      <Footer></Footer>
     </div>
   );
 };
