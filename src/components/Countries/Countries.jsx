@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import Country from "../Country/Country";
 import Footer from "../Footer/Footer";
+import Navber from "../Navbar/Navbar";
 
 const Countries = () => {
   const [countries, setCountries] = useState([]);
@@ -26,6 +27,7 @@ const Countries = () => {
 
   return (
     <div>
+      <Navber></Navber>
       <h3>Countries: {countries.length}</h3>
       {/* visited country */}
       <div>
