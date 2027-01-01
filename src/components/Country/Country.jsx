@@ -14,7 +14,7 @@ const Country = ({ country, handleVisitedCountry, handleVisitedFlags }) => {
     <div className="border border-orange-500 rounded-lg m-4 p-4">
       <div className={`country ${visited ? "bg-blue-200" : "non-visited"}`}>
         <div className="space-y-2">
-          <h3 style={{ color: visited ? "purple" : "black" }}>
+          <h3 className="font-semibold text-2xl" style={{ color: visited ? "purple" : "black" }}>
             {name?.common}
           </h3>
           <img src={flag} alt="" />
